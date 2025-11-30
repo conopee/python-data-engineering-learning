@@ -1,0 +1,34 @@
+# --- Python Basics ---
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environment ---
+# Tohle NIKDY neposílat na git, každý vývojář má mít vlastní venv
+.venv/
+venv/
+env/
+
+# --- Environment Variables & Secrets ---
+# KRITICKÉ: Zde jsou hesla a klíče.
+.env
+
+# --- Data ---
+# Data typicky nepatří do gitu (pokud nejsou malá referenční data)
+data/
+*.db
+*.sqlite
+*.csv
+*.json
+
+# --- Logs ---
+*.log
+
+# --- VS Code ---
+.vscode/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+```
